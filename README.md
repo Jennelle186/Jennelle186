@@ -9,54 +9,15 @@ I'm currently pursuing a **Master's in Information Technology**, where I'm devel
 I enjoy building practical systems that combine software engineering, data, and AI to solve real-world problems.
 
 ---
-
 ## 🚀 What I Work With
 
-**Frontend**
-
-* React.js
-* Next.js
-* TypeScript
-* Tailwind CSS
-* shadcn/ui
-* HTML5 / CSS
-
-**Backend & APIs**
-
-* Python
-* FastAPI
-* Ruby on Rails
-* REST APIs
-
-**Databases & Data**
-
-* PostgreSQL
-* Firebase Firestore
-* MySQL
-* Microsoft Access
-* SQL
-* Python / Pandas / NumPy
-
-**AI & Data Processing**
-
-* AI-powered document processing
-* Information extraction
-* LLM applications
-* LlamaClassify
-* LlamaExtract
-* Exploratory Data Analysis
-* Statistical Analysis
-* Data Visualization
-
-**Cloud & Development Tools**
-
-* Google Cloud Platform
-* Firebase
-* Supabase
-* Git / GitHub
-* Visual Studio Code
-* Jupyter Notebook
-* Anaconda
+| Area | Technologies & Skills |
+|---|---|
+| **Frontend** | React.js · Next.js · TypeScript · Tailwind CSS · shadcn/ui · HTML5/CSS |
+| **Backend & APIs** | Python · FastAPI · Ruby on Rails · REST APIs |
+| **Databases & Data** | PostgreSQL · MySQL · Firebase Firestore · Microsoft Access · SQL · Pandas · NumPy |
+| **AI & Data Processing** | LLM Applications · Document Processing · Information Extraction · LlamaClassify · LlamaExtract · EDA · Statistical Analysis · Data Visualization |
+| **Cloud & Tools** | Google Cloud Platform · Firebase · Supabase · Git · GitHub · VS Code · Jupyter · Anaconda |
 
 ---
 
