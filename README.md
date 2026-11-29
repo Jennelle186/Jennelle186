@@ -69,29 +69,37 @@ AI platform that **classifies, extracts, and verifies** student enrolment docume
 - Versioned audit trail, duplicate detection before AI calls (to cut cost), signed-URL uploads, role-based access with Clerk JWTs
 - Deployed with **Docker Compose, nginx, and Caddy (HTTPS)** on a Linux VPS
 
-`React 19` `TypeScript` `FastAPI` `PostgreSQL` `SQLAlchemy` `Vertex AI` `GCS` `Docker`
+`React 19` `TypeScript` `FastAPI` `PostgreSQL` `SQLAlchemy` `Vertex AI` `GCS` `Docker` · 🌐 [Live site](https://ccs-edms.bid/)
+
+<a href="https://github.com/Jennelle186/capstone"><img src="https://github.com/user-attachments/assets/e6edf94b-79ae-413c-bdf1-535188d174d2" alt="Enrolment Document Management System" width="700"/></a>
 
 ### 🤖 [AutoGrade AI](https://github.com/Jennelle186/AutoGrade-AI-Intelligent-Academic-Management-Automated-Grading-System)
 AI-assisted grading that scores batches of student submissions against a rubric, with a **teacher review workbench** and a weighted gradebook.
 - Grades PDF, DOCX, ZIP, and code files criterion by criterion, using strict JSON-schema AI output
 - Idempotent batch processing: de-duplication, in-flight locks, throttling, and retry with backoff
 
-`React 19` `TypeScript` `Gemini 2.5 Flash` `Firestore` `Tailwind v4`
+`React 19` `TypeScript` `Express` `Gemini 2.5 Flash` `Firestore` `Tailwind v4`
 
-### 📚 [BookHaven: Online Bookstore](https://github.com/Jennelle186/Nextjs-15-E-commerce)
+<a href="https://github.com/Jennelle186/AutoGrade-AI-Intelligent-Academic-Management-Automated-Grading-System"><img src="https://raw.githubusercontent.com/Jennelle186/AutoGrade-AI-Intelligent-Academic-Management-Automated-Grading-System/main/docs/weight-setup.png" alt="AutoGrade AI weight setup" width="700"/></a>
+
+### 📚 [BookHaven: Online Bookstore](https://github.com/Jennelle186/BookHaven-Full-Stack-Online-Bookstore)
 Full-stack e-commerce store with a customer storefront and an admin dashboard for books, authors, and orders.
 
-`Next.js 15` `React 19` `TypeScript` `Supabase` `shadcn/ui` `Zod`
+`Next.js 15` `React 19` `TypeScript` `Supabase` `shadcn/ui` `Zod` · 🌐 [Live site](https://nextjs-ecommerce-omega-drab.vercel.app/)
+
+<a href="https://github.com/Jennelle186/BookHaven-Full-Stack-Online-Bookstore"><img src="https://raw.githubusercontent.com/Jennelle186/BookHaven-Full-Stack-Online-Bookstore/main/docs/book-catalog.png" alt="BookHaven book catalog" width="700"/></a>
 
 ### 🖨️ [Lines Hub: Sales & Inventory System](https://github.com/Jennelle186/Sales-and-Inventory-System) · *Internship, real client*
 Sales, order, and inventory system built for and deployed to a local business, with an order pipeline, product history, and PDF reports.
 
-`React` `Material UI` `Redux` `Firebase Auth` `Firestore` `Firebase Hosting`
+`React` `Material UI` `Redux` `Firebase Auth` `Firestore` `Firebase Hosting` · 🌐 [Live site](https://lines-hub.web.app/)
 
 ### 💧 [Water Refilling Station Ordering System](https://github.com/Jennelle186/Water-Refilling-Station)
 Multi-station ordering platform: customers browse stations and order, and owners manage products and incoming orders. Includes PDF invoices.
 
-`Next.js` `TypeScript` `Supabase` `Tailwind CSS`
+`Next.js` `TypeScript` `Supabase` `Tailwind CSS` · 🌐 [Live site](https://next-js-supabase-roan.vercel.app/)
+
+<a href="https://github.com/Jennelle186/Water-Refilling-Station"><img src="https://raw.githubusercontent.com/Jennelle186/Water-Refilling-Station/main/docs/landing-page.png" alt="Water Refilling Station landing page" width="700"/></a>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -113,6 +121,19 @@ Multi-station ordering platform: customers browse stations and order, and owners
 | 🚗 [**Used Car Price & Market Analysis**](https://github.com/Jennelle186/Data-Analysis-Car_ad-) | End-to-end EDA of **9,576** car listings, cleaned to 8,467: outlier removal, dummy encoding, multicollinearity checks (VIF), and price trends by brand and year | Python · Pandas · Statsmodels · scikit-learn |
 | 📱 [**Customer Behavior & Promo Impact**](https://github.com/Jennelle186/Exploring-Customer-Behavior-Profiles-and-Promo-Impact) | Analyzed 5 months of food-ordering app data for promo impact, device usage, and blacklisted-customer share | Python · Pandas · Matplotlib |
 | 📈 [**SPARTA Excel Analytics Portfolio**](https://github.com/Jennelle186/Excel-Projects) | 5 dashboards (marketing KPIs, customer profiling, municipal development, education survey, COVID-19 humanitarian 3W) using **33 pivot tables, slicers, INDEX/MATCH, and data validation** | Excel · Pivot Tables · Dashboards |
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://github.com/Jennelle186/Cardiovascular-Data-Set"><img src="https://raw.githubusercontent.com/Jennelle186/Cardiovascular-Data-Set/main/docs/correlation-heatmap.png" alt="Cardiovascular correlation heatmap"/></a><br/><sub>Cardiovascular: correlation heatmap</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/Jennelle186/Drug-Consumption-Analysis"><img src="https://raw.githubusercontent.com/Jennelle186/Drug-Consumption-Analysis/main/docs/personality-drug-correlation-heatmap.png" alt="Personality traits vs drug use heatmap"/></a><br/><sub>Drug use: personality traits vs drug use</sub></td>
+    <td align="center" width="33%"><a href="https://github.com/Jennelle186/Data-Analysis-Car_ad-"><img src="https://raw.githubusercontent.com/Jennelle186/Data-Analysis-Car_ad-/main/docs/top-5-brands-total-price.png" alt="Top 5 car brands by total listing value"/></a><br/><sub>Used cars: top 5 brands by total value</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Jennelle186/Exploring-Customer-Behavior-Profiles-and-Promo-Impact"><img src="https://raw.githubusercontent.com/Jennelle186/Exploring-Customer-Behavior-Profiles-and-Promo-Impact/main/docs/device-usage.png" alt="Device usage by customers"/></a><br/><sub>Promo impact: device usage</sub></td>
+    <td align="center"><a href="https://github.com/Jennelle186/Excel-Projects"><img src="https://raw.githubusercontent.com/Jennelle186/Excel-Projects/main/docs/qr-code-marketing-dashboard.png" alt="QR code marketing Excel dashboard"/></a><br/><sub>Excel: QR code marketing dashboard</sub></td>
+    <td align="center"><a href="https://github.com/Jennelle186/Excel-Projects"><img src="https://raw.githubusercontent.com/Jennelle186/Excel-Projects/main/docs/covid19-humanitarian-3w-dashboard.png" alt="COVID-19 humanitarian Excel dashboard"/></a><br/><sub>Excel: COVID-19 humanitarian dashboard</sub></td>
+  </tr>
+</table>
 
 ---
 
